@@ -304,6 +304,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0119-pascals-triangle-ii) |
@@ -363,6 +364,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0013-roman-to-integer) |
+| [0022-generate-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0242-valid-anagram](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
@@ -494,5 +496,10 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->

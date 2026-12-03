@@ -364,6 +364,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0058-length-of-last-word) |
@@ -494,10 +495,12 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 ## Backtracking

@@ -467,6 +467,7 @@
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0225-implement-stack-using-queues) |
 | [0387-first-unique-character-in-a-string](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0387-first-unique-character-in-a-string) |
 ## Counting Sort
 |  |
@@ -519,6 +520,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0020-valid-parentheses) |
+| [0225-implement-stack-using-queues](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0225-implement-stack-using-queues) |
 | [1021-remove-outermost-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -535,4 +537,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0014-longest-common-prefix) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->

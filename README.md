@@ -103,6 +103,7 @@
 | [3731-find-missing-elements](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3838-weighted-word-mapping](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3838-weighted-word-mapping) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3895-count-digit-appearances](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3895-count-digit-appearances) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
@@ -501,6 +502,7 @@
 |  |
 | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Linked List
 |  |
 | ------- |

@@ -210,6 +210,7 @@
 | [0231-power-of-two](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0367-valid-perfect-square) |
@@ -570,4 +571,8 @@
 | [0496-next-greater-element-i](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0503-next-greater-element-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

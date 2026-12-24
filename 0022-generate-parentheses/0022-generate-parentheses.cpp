@@ -19,9 +19,7 @@ public:
     }
     vector<string> generateParenthesis(int n) {
         string curr = "";
-        int open = 0;
-        int close = 0;
-        solve(curr,n,open,close);
+        solve(curr,n,0,0);
         return result;
     }
 };

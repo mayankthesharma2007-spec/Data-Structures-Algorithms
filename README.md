@@ -108,6 +108,7 @@
 | [3731-find-missing-elements](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3838-weighted-word-mapping](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3895-count-digit-appearances](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3895-count-digit-appearances) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -153,6 +154,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3731-find-missing-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3842-toggle-light-bulbs](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3842-toggle-light-bulbs) |
 | [3941-password-strength](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3941-password-strength) |
 | [3945-digit-frequency-score](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3945-digit-frequency-score) |
 ## Binary Search
@@ -311,6 +313,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -353,6 +356,7 @@
 | [3271-hash-divided-string](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3271-hash-divided-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3838-weighted-word-mapping](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3842-toggle-light-bulbs) |
 ## Union-Find
 |  |
 | ------- |

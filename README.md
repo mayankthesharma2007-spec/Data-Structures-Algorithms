@@ -58,6 +58,7 @@
 | [0744-find-smallest-letter-greater-than-target](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0832-flipping-an-image](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0832-flipping-an-image) |
 | [0875-koko-eating-bananas](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0875-koko-eating-bananas) |
+| [0907-sum-of-subarray-minimums](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0912-sort-an-array) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0976-largest-perimeter-triangle](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0976-largest-perimeter-triangle) |
@@ -338,6 +339,7 @@
 | [0152-maximum-product-subarray](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0410-split-array-largest-sum) |
+| [0907-sum-of-subarray-minimums](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0907-sum-of-subarray-minimums) |
 ## Simulation
 |  |
 | ------- |
@@ -547,6 +549,7 @@
 | [0496-next-greater-element-i](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0735-asteroid-collision) |
+| [0907-sum-of-subarray-minimums](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0907-sum-of-subarray-minimums) |
 | [1021-remove-outermost-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -574,6 +577,7 @@
 | ------- |
 | [0496-next-greater-element-i](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0503-next-greater-element-ii) |
+| [0907-sum-of-subarray-minimums](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/2104-sum-of-subarray-ranges) |
 ## Brainteaser
 |  |

@@ -10,9 +10,6 @@ public:
         else if(30<timer && timer<=90){
             return "Red";
         }
-        else{
-            return "Invalid";
-        }
-        return {};
+        return "Invalid";
     }
 };

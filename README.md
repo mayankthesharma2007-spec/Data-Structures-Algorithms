@@ -561,6 +561,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0496-next-greater-element-i) |
@@ -588,6 +589,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0232-implement-queue-using-stacks) |
 ## Monotonic Stack

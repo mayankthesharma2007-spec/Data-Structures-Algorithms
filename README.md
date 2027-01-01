@@ -177,6 +177,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0367-valid-perfect-square) |
@@ -615,4 +616,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0239-sliding-window-maximum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mayankthesharma2007-spec/Data-Structures-Algorithms/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
